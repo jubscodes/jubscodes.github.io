@@ -1,10 +1,10 @@
 # jubs.studio
 
-> Design engineering solo studio by Julia Hoffmann Buratto (@jubscodes). Opinionated UI kits and AI design tools for developers and agents.
+> Personal site of Julia Hoffmann Buratto (@jubscodes). She builds products from the ground up, usually with a small team and a few agents.
 
 ## Skills
 
-Currently building front-end + design systems at Shippit. Core skills:
+CTO at Mutav (onchain rental-guarantee reserves, mutav.finance) and leading product at Rivool, a Brazilian fintech. Core skills:
 
 - Design systems — Figma → Tailwind handoff, shadcn ecosystem, token-based architecture
 - Front-end engineering — React 19, Next.js 16, TypeScript, static export
@@ -17,7 +17,7 @@ Reach out for collaboration, technical questions, or trading notes via LinkedIn 
 
 ## About
 
-jubs.studio is a design engineering solo studio focused on building opinionated developer tools that bridge design and code. Founded by Julia Hoffmann Buratto, a design engineer who builds UI component libraries and AI-powered design tooling.
+jubs.studio is Julia Hoffmann Buratto's personal site. She works across the whole stack, from Solana and Soroban contracts to product front ends, and builds the agent harnesses, design systems and quality checks her teams ship with. Her open-source work includes get-shit-pretty and harness-doctor.
 
 ## Projects
 
@@ -33,7 +33,7 @@ Design engineering for AI coding tools. A complete design pipeline that runs in 
 
 ## Selected work
 
-### Shippit (2025 — present, Design Engineer)
+### Shippit (2025 — 2026, Design Engineer)
 Built front-end for an agentic AI platform. Authored AI rules, refactored the codebase, established a design system that scales with the product.
 URL: https://jubs.studio/projects/shippit/
 

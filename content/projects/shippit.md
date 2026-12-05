@@ -7,7 +7,7 @@ order: 1
 role: Design Engineer
 company: Shippit
 company_url: https://shippit.app
-period: 2025 – present
+period: 2025 – 2026
 start_date: 2025-09
 end_date: null
 location: Remote
@@ -21,7 +21,7 @@ images:
   - { src: /images/projects/shippit/shippit-3.png, alt: Shippit }
   - { src: /images/projects/shippit/shippit-4.png, alt: Shippit }
   - { src: /images/projects/shippit/shippit-5.png, alt: Shippit }
-outcome: Design engineering at Shippit. Front-end for client projects (BWB Tokenization, Founderhaus Base, Learn to Fly), built the current shippit.app website, and exploring Claude plugins for the team's AI tooling.
+outcome: Design engineering at Shippit. Front-end for client projects (BWB Tokenization, Founderhaus Base, Learn to Fly), built the current shippit.app website, and explored Claude plugins for the team's AI tooling.
 tags: [design-engineering, design-systems, react, claude-plugins, ai-rules, client-work]
 links:
   - { label: "shippit.app", href: "https://shippit.app", external: true }
@@ -40,7 +40,7 @@ Three threads:
 The through-line: clean front-end, design systems that scale, AI rules that govern how agents propose code.
 
 ## Outcome
-Active engagement. Client projects shipped or in flight. shippit.app live. Claude plugins still experimental, exploring how far we can push design and agent workflows inside the IDE.
+Client projects shipped. shippit.app live. Claude plugins stayed experimental, exploring how far we could push design and agent workflows inside the IDE.
 
 ## Deep Dive
 

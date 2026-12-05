@@ -18,7 +18,7 @@ export const structuredData = {
       "@id": "https://jubs.studio/#person",
       "name": "Julia Hoffmann Buratto",
       "alternateName": "jubscodes",
-      "jobTitle": "Design Engineer",
+      "jobTitle": "CTO at Mutav",
       "url": "https://jubs.studio",
       "mainEntityOfPage": "https://jubs.studio/about/",
       "sameAs": [

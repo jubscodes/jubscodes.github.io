@@ -17,9 +17,9 @@ const mono = JetBrains_Mono({
 });
 
 const SITE_URL = "https://jubs.studio";
-const SITE_TITLE = "Julia Hoffmann · Design Engineering · jubs.studio";
+const SITE_TITLE = "Julia Hoffmann Buratto (Jubs)";
 const SITE_DESCRIPTION =
-  "Julia Hoffmann Buratto — Design Engineer building AI tooling, design systems, and onchain UX. Cofounder at Notus. Built CypherCN and Get Shit Pretty.";
+  "I build products from the ground up, usually with a small team and a few agents. CTO at Mutav, leading product at Rivool.";
 const OG_IMAGE = "/images/projects/heimdall/cover.png";
 
 export const metadata: Metadata = {
@@ -31,14 +31,14 @@ export const metadata: Metadata = {
     type: "website",
     url: SITE_URL,
     siteName: "jubs.studio",
-    title: "Julia Hoffmann · Design Engineering",
+    title: SITE_TITLE,
     description: SITE_DESCRIPTION,
     images: [
       {
         url: OG_IMAGE,
         width: 1200,
         height: 630,
-        alt: "jubs.studio — Julia Hoffmann, Design Engineering",
+        alt: "jubs.studio, Julia Hoffmann Buratto (Jubs)",
       },
     ],
   },
@@ -46,7 +46,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     site: "@hoffz_eth",
     creator: "@hoffz_eth",
-    title: "Julia Hoffmann · Design Engineering",
+    title: SITE_TITLE,
     description: SITE_DESCRIPTION,
     images: [OG_IMAGE],
   },

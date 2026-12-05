@@ -11,7 +11,7 @@ export function Hero() {
         Code with taste.
       </h1>
       <p className="mb-10 max-w-[480px] text-lg text-muted">
-        A design engineering solo studio. Opinionated UI kits and AI design tools — for devs and agents alike.
+        I build products from the ground up, usually with a small team and a few agents. These days that&apos;s Mutav, where I&apos;m CTO, and Rivool, where I lead product.
       </p>
       <div className="flex flex-wrap items-center gap-4">
         <a
