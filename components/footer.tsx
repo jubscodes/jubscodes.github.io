@@ -72,7 +72,7 @@ export function Footer() {
               <p className="font-mono text-[15px] font-medium">jubs.studio</p>
               <p className="mt-1 text-sm text-fg">Julia Hoffmann</p>
               <p className="mt-3 max-w-[28ch] text-sm leading-relaxed text-muted">
-                Design engineering · Solo studio · For builders.
+                Work and notes from someone who likes building whole things.
               </p>
             </div>
             <FooterColumn label="Projects" items={links.projects} accent="primary" />

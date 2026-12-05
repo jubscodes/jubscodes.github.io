@@ -1,6 +1,6 @@
 # jubs.studio
 
-> Design engineering solo studio by Julia Hoffmann Buratto (@jubscodes). Opinionated UI kits and AI design tools for developers and agents.
+> Personal site of Julia Hoffmann Buratto (@jubscodes). She builds products from the ground up, usually with a small team and a few agents.
 
 ## Skills
 
@@ -17,7 +17,7 @@ Reach out for collaboration, technical questions, or trading notes via LinkedIn 
 
 ## About
 
-jubs.studio is a design engineering solo studio focused on building opinionated developer tools that bridge design and code. Founded by Julia Hoffmann Buratto, a design engineer who builds UI component libraries and AI-powered design tooling.
+jubs.studio is Julia Hoffmann Buratto's personal site. She works across the whole stack, from Solana and Soroban contracts to product front ends, and builds the agent harnesses, design systems and quality checks her teams ship with. Her open-source work includes get-shit-pretty and harness-doctor.
 
 ## Projects
 
