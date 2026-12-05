@@ -4,7 +4,7 @@
 
 ## Skills
 
-Currently building front-end + design systems at Shippit. Core skills:
+CTO at Mutav (onchain rental-guarantee reserves, mutav.finance) and leading product at Rivool, a Brazilian fintech. Core skills:
 
 - Design systems — Figma → Tailwind handoff, shadcn ecosystem, token-based architecture
 - Front-end engineering — React 19, Next.js 16, TypeScript, static export
@@ -33,7 +33,7 @@ Design engineering for AI coding tools. A complete design pipeline that runs in 
 
 ## Selected work
 
-### Shippit (2025 — present, Design Engineer)
+### Shippit (2025 — 2026, Design Engineer)
 Built front-end for an agentic AI platform. Authored AI rules, refactored the codebase, established a design system that scales with the product.
 URL: https://jubs.studio/projects/shippit/
 

@@ -17,7 +17,7 @@ export const skills: Skill[] = [
     name: "Product leadership",
     years: 5,
     projects: [
-      { name: "Shippit · BWB Tokenization (product engineer)", href: "/projects/shippit/", period: "2025—" },
+      { name: "Shippit · BWB Tokenization (product engineer)", href: "/projects/shippit/", period: "2025—26" },
       { name: "Notus Labs (Cofounder & COO)", period: "2023—25" },
       { name: "Chainless (Operations · COO)", href: "/projects/chainless/", period: "2023—24" },
       { name: "Florianópolis Urban Planning Platform", period: "2023" },
@@ -29,7 +29,7 @@ export const skills: Skill[] = [
     name: "Onchain UX",
     years: 5,
     projects: [
-      { name: "BWB Tokenization (real estate)", period: "2025—" },
+      { name: "BWB Tokenization (real estate)", period: "2025—26" },
       { name: "Chainless KYC + PIX/onchain", href: "/projects/chainless/", period: "2023—24" },
       { name: "The Gens (Aurora generative NFT)", period: "2023" },
       { name: "AnyDAO (LayerZero cross-chain)", period: "2022" },
@@ -42,7 +42,7 @@ export const skills: Skill[] = [
     name: "Blockchain",
     years: 5,
     projects: [
-      { name: "BWB Tokenization (real estate · EVM)", period: "2025—" },
+      { name: "BWB Tokenization (real estate · EVM)", period: "2025—26" },
       { name: "Chainless (PIX + onchain transactions)", href: "/projects/chainless/", period: "2023—24" },
       { name: "Notus Labs (multichain infra)", period: "2023—24" },
       { name: "The Gens (Aurora · NEAR)", period: "2023" },
@@ -56,8 +56,8 @@ export const skills: Skill[] = [
     name: "Design systems",
     years: 4,
     projects: [
-      { name: "Shippit (front-end + system)", href: "/projects/shippit/", period: "2025—" },
-      { name: "BWB Tokenization (front-end lead)", period: "2025—" },
+      { name: "Shippit (front-end + system)", href: "/projects/shippit/", period: "2025—26" },
+      { name: "BWB Tokenization (front-end lead)", period: "2025—26" },
       { name: "Get Shit Pretty (design engineering for AI tools)", period: "2025—" },
       { name: "Learn to Fly (Expo/RN refactor)", period: "2025" },
       { name: "Chainless (Nucleus customization)", href: "/projects/chainless/", period: "2023—24" },
@@ -83,7 +83,7 @@ export const skills: Skill[] = [
     name: "Account Abstraction",
     years: 3,
     projects: [
-      { name: "BWB Tokenization (Privy embedded wallets)", period: "2025—" },
+      { name: "BWB Tokenization (Privy embedded wallets)", period: "2025—26" },
       { name: "Notus API (smart account infra)", period: "2024—25" },
       { name: "Chainless (gasless onchain UX via Notus)", href: "/projects/chainless/", period: "2023—24" },
     ],
@@ -93,8 +93,8 @@ export const skills: Skill[] = [
     name: "Front-end engineering",
     years: 2,
     projects: [
-      { name: "Shippit (Remix · Convex · Shadcn)", href: "/projects/shippit/", period: "2025—" },
-      { name: "BWB Tokenization (React Router 7)", period: "2025—" },
+      { name: "Shippit (Remix · Convex · Shadcn)", href: "/projects/shippit/", period: "2025—26" },
+      { name: "BWB Tokenization (React Router 7)", period: "2025—26" },
       { name: "Tools for the Commons (Nuxt · Vue)", period: "2025" },
       { name: "Founderhaus Base (Farcaster Mini App)", period: "2025" },
       { name: "Learn to Fly (Expo · NativeWind)", period: "2025" },
@@ -115,7 +115,7 @@ export const skills: Skill[] = [
     name: "AI coding tools",
     years: 1,
     projects: [
-      { name: "Shippit AI rules (Cursor / Claude)", href: "/projects/shippit/", period: "2025—" },
+      { name: "Shippit AI rules (Cursor / Claude)", href: "/projects/shippit/", period: "2025—26" },
       { name: "Get Shit Pretty", period: "2025—" },
       { name: "CypherCN registry", period: "2025—" },
     ],

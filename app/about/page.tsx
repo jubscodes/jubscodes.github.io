@@ -9,7 +9,7 @@ import { skills } from "@/content/skills";
 const SITE_URL = "https://jubs.studio";
 const PAGE_URL = `${SITE_URL}/about/`;
 const PAGE_DESCRIPTION =
-  "Julia Hoffmann Buratto — Product Engineer who ships end-to-end. Cofounded Notus, launched Chainless on App Store / Play Store with full KYC. Currently at Shippit. Open to Product Engineer roles.";
+  "Julia Hoffmann Buratto. CTO at Mutav, leading product at Rivool. Cofounded Notus, launched Chainless on App Store / Play Store with full KYC.";
 const OG_IMAGE = "/images/projects/heimdall/cover.png";
 
 export const metadata: Metadata = {
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
         url: OG_IMAGE,
         width: 1200,
         height: 630,
-        alt: "About Julia Hoffmann — Product Engineer",
+        alt: "About Julia Hoffmann Buratto",
       },
     ],
   },
@@ -54,7 +54,7 @@ export default async function AboutPage() {
         </h1>
         <div className="mt-4 h-0.5 w-16 bg-secondary" />
         <p className="mt-6 font-mono text-xs uppercase tracking-wider text-muted">
-          Product Engineer · Currently at Shippit · Florianópolis
+          CTO at Mutav · Product at Rivool · Florianópolis
         </p>
       </Container>
 
@@ -65,8 +65,10 @@ export default async function AboutPage() {
           Cofounder & COO at Notus from 2023 to 2025 — a Brazilian crypto fintech — running
           operations through Chainless&apos;s public launch at Blockchain Rio. Before that,
           sole designer for Heimdall (crypto data platform), building a complete
-          Figma-to-Tailwind design system. Currently leading front-end and architecture
-          for BWB Tokenization at Shippit.
+          Figma-to-Tailwind design system. From 2025 to 2026, Design Engineer at Shippit,
+          where I led front-end and architecture for BWB Tokenization, a client project.
+          Today I am CTO at Mutav (onchain rental-guarantee reserves) and lead product at
+          Rivool, a Brazilian fintech.
         </p>
       </ContentBlock>
 
@@ -74,8 +76,8 @@ export default async function AboutPage() {
         <p>
           Product Engineer who ships end-to-end. Cofounded Notus and ran operations as
           COO through Chainless&apos;s launch on App Store / Play Store with full KYC —
-          120 onboards on day one at Blockchain Rio. Today I lead front-end and
-          architecture for BWB Tokenization at Shippit — authorization system,
+          120 onboards on day one at Blockchain Rio. At Shippit I led front-end and
+          architecture for BWB Tokenization: authorization system,
           milestone-driven docs, and the production code behind it. Years in Figma
           taught me how systems should feel; now I build them in React, TypeScript,
           and Convex. On the side: component libraries (CypherCN), AI coding tools
