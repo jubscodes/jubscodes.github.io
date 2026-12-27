@@ -22,11 +22,8 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-          cache: npm
-      - run: npm ci
-      - run: npm test
-      - run: npm run build
-      - run: cp CNAME out/CNAME
+      # The site moved to juliaburatto.com. The Next.js app stays in the repo and is no longer built.
+      - run: node scripts/redirects.mjs
       - uses: actions/upload-pages-artifact@v3
         with:
           path: out
